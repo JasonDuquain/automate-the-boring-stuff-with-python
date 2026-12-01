@@ -13,5 +13,5 @@ advertised_capacity = float(advertised_capacity)
 
 real_capacity = str(round(advertised_capacity * discrepancy, 2))
 
-print('the real test test actual capacity is ' + real_capacity + ' ' + unit)
+print('the yes yes yes actual capacity is ' + real_capacity + ' ' + unit)
 
