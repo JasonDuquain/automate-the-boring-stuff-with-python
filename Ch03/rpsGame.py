@@ -1,5 +1,7 @@
 import random, sys
 
+print('hayyy);
+
 print('ROCK, PAPER, SCISSORS')
 
 # These variables keep track of the number of wins, losses, and ties.
