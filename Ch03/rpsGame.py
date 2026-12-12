@@ -1,6 +1,6 @@
 import random, sys
 
-print('hayyy);
+print('hayyyhghghgh);
 
 print('ROCK, PAPER, SCISSORS')
 
